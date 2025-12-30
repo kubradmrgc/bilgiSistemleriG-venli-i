@@ -1,0 +1,1 @@
+# bilgiSistemleriG-venli-i
